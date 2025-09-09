@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<h2 class="text-center mb-4">Our Coffee Menu</h2>
+<p class="text-center mb-4">Freshly brewed and hand-picked coffee for you.</p>
+
+<div class="row justify-content-center">
+  {% for coffee in coffee_list %}
+  <div class="col-md-4 mb-4 d-flex justify-content-center">
+    
+ </div>
+    </div>
+  </div>
+  {% empty %}
+    <p class="text-center">No coffee items available.</p>
+  {% endfor %}
+</div>
+{% endblock %}
+
+
